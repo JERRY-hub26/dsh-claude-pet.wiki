@@ -7,6 +7,8 @@ DeepSeek Harness 的一个插件：在界面角落放一只桌宠。她会眨眼
 - 不需要模型，不需要 API Key
 - 仓库：<https://github.com/JERRY-hub26/dsh-claude-pet>
 
+![同一个她，三种样子](https://raw.githubusercontent.com/JERRY-hub26/dsh-claude-pet/main/docs/screenshots/cover.png)
+
 ## 从哪一页开始
 
 | 你想做的事 | 看这一页 |
